@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "S. Kathleen Bandt": {},
+    "Jarod L. Roland": {},
+    "Mrinal Pahwa": {},
+    "Carl D. Hacker": {},
+    "David T. Bundy": {},
+    "Jonathan D. Breshears": {},
+    "Mohit Sharma": {},
+    "Joshua S. Shimony": {},
+    "Eric C. Leuthardt": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.4766608",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0173448",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000603",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000603",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Intraoperative ECoG in high-grade glioma (Bandt et al. 2017; figshare 4766608) - private NEMAR copy",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "526 MB (13 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".npz",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intraoperative electrocorticography (ECoG) recorded from six patients with high-grade glioma during awake craniotomy, before tumour resection. The dataset contains baseline continuous recordings sampled at 1200 Hz, converted to BIDS/BrainVision format from the BCI2000 exports released as supporting information of Bandt et al. (2017). It supports study of how high-grade glial neoplasms affect human cortical electrophysiology.",
+  "methods_description": "Baseline intraoperative ECoG was recorded from 64 channels at 1200 Hz with BCI2000 during awake craniotomy before tumour resection. One continuous run per patient was converted to BrainVision float32 format with the stored values unchanged. Identifying BCI2000 parameters were withheld.",
+  "keywords": [
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "Glioma",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
+    },
+    {
+      "term": "high-grade glioma"
+    },
+    {
+      "term": "intraoperative recording"
+    },
+    {
+      "term": "awake craniotomy"
+    }
+  ],
+  "source_hash": "ec872ee823ed77029cca30fc366ecd0de575ccb2974aaf888597824edd1222f6"
+}
