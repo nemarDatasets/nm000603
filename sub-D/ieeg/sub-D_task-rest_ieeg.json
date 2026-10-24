@@ -1,0 +1,32 @@
+{
+  "TaskName": "rest",
+  "TaskDescription": "Baseline intraoperative electrocorticography acquired before tumour resection during an awake craniotomy (Bandt et al. 2017, Methods: 'Following acquisition of a baseline ECoG signal, surgical resection ...'); release file 'PatientDdata'.",
+  "SamplingFrequency": 1200.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BCI2000 parameters (release params file)": {
+      "FilterEnabled": "1",
+      "FilterHighPass": "0.1",
+      "FilterLowPass": "0",
+      "FilterModelOrder": "8",
+      "FilterType": "1",
+      "NotchEnabled": "0",
+      "NotchHighPass": [],
+      "NotchLowPass": [],
+      "CommonReference": "1",
+      "CommonGround": "1",
+      "SignalType": "1",
+      "AcquisitionMode": "0"
+    }
+  },
+  "iEEGReference": "n/a (not stated in the release; BCI2000 CommonReference parameter in sourcedata JSON)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "intraoperative subdural grid over the tumour and surrounding cortex (Bandt et al. 2017)",
+  "ECOGChannelCount": 48,
+  "SEEGChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 305.55,
+  "InstitutionName": "Washington University School of Medicine, St. Louis",
+  "SoftwareVersions": "BCI2000 (release parameter file)"
+}

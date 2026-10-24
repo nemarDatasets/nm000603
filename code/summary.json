@@ -1,0 +1,40 @@
+{
+ "mode": "bnd",
+ "runs": 6,
+ "subjects": [
+  "sub-A",
+  "sub-B",
+  "sub-C",
+  "sub-D",
+  "sub-E",
+  "sub-F"
+ ],
+ "n_subjects": 6,
+ "hours": 0.5698685185185185,
+ "rt_all": true,
+ "sourcedata_identical_after_header": true,
+ "max_rel_err_f32": 0.0,
+ "withheld_fields_nonempty": {
+  "DataDirectory": 6,
+  "SubjectName": 6,
+  "SubjectSession": 6,
+  "SubjectRun": 6,
+  "ID_System": 0,
+  "ID_Amp": 0,
+  "ID_Montage": 0,
+  "DeviceIDMaster": 6,
+  "DeviceIDs": 6,
+  "StorageTime": 6,
+  "SignalSourcePort": 6,
+  "SignalSourceIP": 6,
+  "ConnectorInputAddress": 0,
+  "UserComment": 6,
+  "ConnectorOutputAddress": 0,
+  "ApplicationPort": 6,
+  "ApplicationIP": 6,
+  "SignalProcessingPort": 6,
+  "SignalProcessingIP": 6,
+  "states_written": 1
+ },
+ "date_strings_omitted": 24
+}

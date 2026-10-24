@@ -1,0 +1,26 @@
+[
+{
+"stem": "sub-A_task-rest_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-B_task-rest_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-C_task-rest_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-D_task-rest_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-E_task-rest_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-F_task-rest_ieeg",
+"max_rel_err_f32": 0.0
+}
+]

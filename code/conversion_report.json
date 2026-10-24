@@ -1,0 +1,128 @@
+[
+{
+"file": "S1_File.mat",
+"params": "S2_File.mat",
+"subject": "A",
+"stem": "sub-A_task-rest_ieeg",
+"n_samples": 432128,
+"n_channels": 64,
+"sfreq": 1200.0,
+"dur_s": 360.1066666666667,
+"sha256_signals_mat": "c5214d3a596a18b1b66f4f66eea8c3c5403ac5dcc4ad693d30c47ddebf457755",
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_float32_exact": 0,
+"gains": [
+1.0
+],
+"offsets": [
+0.0
+],
+"channel_names_in_release": 0
+},
+{
+"file": "S3_File.mat",
+"params": "S4_File.mat",
+"subject": "B",
+"stem": "sub-B_task-rest_ieeg",
+"n_samples": 432128,
+"n_channels": 64,
+"sfreq": 1200.0,
+"dur_s": 360.1066666666667,
+"sha256_signals_mat": "7ce52fb9ce16a284ce70c30938c846bc7f58b90431bf49900d895367b5b747c0",
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_float32_exact": 0,
+"gains": [
+1.0
+],
+"offsets": [
+0.0
+],
+"channel_names_in_release": 0
+},
+{
+"file": "S5_File.mat",
+"params": "S6_File.mat",
+"subject": "C",
+"stem": "sub-C_task-rest_ieeg",
+"n_samples": 432128,
+"n_channels": 48,
+"sfreq": 1200.0,
+"dur_s": 360.1066666666667,
+"sha256_signals_mat": "6902e647b9ebbd63bf2948b4f2923f82d2f347d6b496b834007051ac3945f583",
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_float32_exact": 0,
+"gains": [
+1.0
+],
+"offsets": [
+0.0
+],
+"channel_names_in_release": 0
+},
+{
+"file": "S7_File.mat",
+"params": "S8_File.mat",
+"subject": "D",
+"stem": "sub-D_task-rest_ieeg",
+"n_samples": 366660,
+"n_channels": 48,
+"sfreq": 1200.0,
+"dur_s": 305.55,
+"sha256_signals_mat": "8fd486454ac7aba08e0d7a5af6d592d62ff9605d2c2a1837c4e0b62a4caacc18",
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_float32_exact": 0,
+"gains": [
+1.0
+],
+"offsets": [
+0.0
+],
+"channel_names_in_release": 0
+},
+{
+"file": "S9_File.mat",
+"params": "S10_File.mat",
+"subject": "E",
+"stem": "sub-E_task-rest_ieeg",
+"n_samples": 366660,
+"n_channels": 64,
+"sfreq": 1200.0,
+"dur_s": 305.55,
+"sha256_signals_mat": "60a80a40fbae9aa78b5277bba46616b64e7427a6b43429dcb4c9a5a6ab71be2f",
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_float32_exact": 0,
+"gains": [
+1.0
+],
+"offsets": [
+0.0
+],
+"channel_names_in_release": 0
+},
+{
+"file": "S11_File.mat",
+"params": "S12_File.mat",
+"subject": "F",
+"stem": "sub-F_task-rest_ieeg",
+"n_samples": 432128,
+"n_channels": 48,
+"sfreq": 1200.0,
+"dur_s": 360.1066666666667,
+"sha256_signals_mat": "7cd7645d7517b3106c5d895eaaf44f62e9409e17642d29c886f9ecac9e2775c4",
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_float32_exact": 0,
+"gains": [
+1.0
+],
+"offsets": [
+0.0
+],
+"channel_names_in_release": 0
+}
+]

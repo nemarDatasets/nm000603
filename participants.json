@@ -1,0 +1,8 @@
+{
+  "release_label": {
+    "Description": "patient label in the release file captions (S<n> File: Patient<X>data / Patient<X>params)"
+  },
+  "group": {
+    "Description": "cohort per Bandt et al. 2017 (inclusion required glioblastoma on pathology)"
+  }
+}
