@@ -28,3 +28,8 @@ signal file also holds the BCI2000 `states` (per-sample state vector), the state
 ## Ethics (quoted from the article)
 "Study protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine.
 Before inclusion, all patients provided written informed consent for study participation." (Bandt et al. 2017, Methods)
+
+## Review notes (Julien Gadonneix report, Oct 2026)
+
+- Participant A is dominated by line noise: 60 and 120 Hz hold about 96% of the power (1-40 Hz band-passed SD 122 vs 41-84 in
+  participants B-F). As released; filter before use.
