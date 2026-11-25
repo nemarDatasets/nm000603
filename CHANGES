@@ -1,2 +1,5 @@
+1.0.1 2026-11-25
+  - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
+
 Unreleased (Oct 2026, review of Julien Gadonneix's 29 Oct 2026 report)
   - README: participant A line-noise note.

@@ -1,5 +1,5 @@
 {
-  "Name": "Intraoperative ECoG in high-grade glioma (Bandt et al. 2017; figshare 4766608) - private NEMAR copy",
+  "Name": "Intraoperative electrocorticography in patients with high-grade glioma",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -33,5 +33,6 @@
       "Name": "dep1024b_conv.py",
       "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."
     }
-  ]
+  ],
+  "Version": "1.0.1"
 }
