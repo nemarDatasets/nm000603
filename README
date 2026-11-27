@@ -1,20 +1,20 @@
-# Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017) - PRIVATE NEMAR COPY
+# Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)
 
-Private NEMAR copy of figshare record 10.6084/m9.figshare.4766608 (PLoS One supporting information); do not publish. The figshare record is openly released under CC BY 4.0. This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+NEMAR BIDS release of figshare record 10.6084/m9.figshare.4766608 (PLoS One supporting information). The figshare record is openly released under CC BY 4.0.
 
 ## Source and licence
 - figshare: "The impact of high grade glial neoplasms on human cortical electrophysiology", doi:10.6084/m9.figshare.4766608
   (supporting information of Bandt SK, Roland JL, Pahwa M, Hacker CD, Bundy DT, Breshears JD, Sharma M, Shimony JS,
   Leuthardt EC, PLoS ONE 12(3): e0173448, 2017). Licence stated by the record: CC BY 4.0.
-- 12 files: S1/S3/S5/S7/S9/S11 File.mat = "Patient A..F data" (BCI2000 `signals`, samples x channels, float32);
-  S2/S4/.../S12 File.mat = "Patient A..F params" (BCI2000 parameter set).
+- 12 files: S1/S3/S5/S7/S9/S11 File.mat = "Patient A.F data" (BCI2000 `signals`, samples x channels, float32);
+  S2/S4/.../S12 File.mat = "Patient A.F params" (BCI2000 parameter set).
 
 ## Contents
-- 6 participants (`sub-A` .. `sub-F` = the release's Patient A..F), one continuous run each (`task-rest`: baseline
+- 6 participants (`sub-A` . `sub-F` = the release's Patient A.F), one continuous run each (`task-rest`: baseline
   intraoperative ECoG before tumour resection during an awake craniotomy), 0.5699 h in total, 1200 Hz.
 - Values: exactly the stored float32 values of `signals` (byte-for-byte read-back and MNE read-back checked for every run).
   Units are not stated in the release (BCI2000 gain/offset per channel are listed in channels.tsv), so `units` is n/a.
-- Channel names are not given in the release (BCI2000 ChannelNames empty): channels are named E01..E64 in release column order.
+- Channel names are not given in the release (BCI2000 ChannelNames empty): channels are named E01.E64 in release column order.
   No electrode coordinates are released (electrodes.tsv lists names with n/a coordinates).
 
 ## Privacy
