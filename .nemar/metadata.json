@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Intraoperative electrocorticography in patients with high-grade glioma",
-  "description": "Intraoperative electrocorticography (ECoG) recorded at 1200 Hz from six patients with high-grade glioma during awake craniotomy. Each patient contributed one continuous baseline resting recording acquired before tumor resection, totaling about 0.57 hours. The data accompany a study of how high-grade glial neoplasms affect human cortical electrophysiology and are provided in BIDS format with BrainVision signals.",
-  "methods_description": "Baseline intraoperative ECoG was acquired with BCI2000 during awake craniotomy before tumor resection, sampled at 1200 Hz with up to 64 channels. Written informed consent was obtained and the protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine. Signals were converted from BCI2000 float32 exports to BrainVision format, and identifying parameters were withheld.",
+  "title": "Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)",
+  "description": "Intraoperative electrocorticography (ECoG) recorded from six patients with high-grade glioma during awake craniotomy. Each patient contributed one continuous baseline recording made before tumour resection, sampled at 1200 Hz on 64 channels. The data are a signal-identical BIDS conversion of the figshare supporting information for Bandt et al. (2017), which examined how high-grade glial neoplasms affect human cortical electrophysiology.",
+  "methods_description": "Baseline intraoperative ECoG was recorded with BCI2000 at 1200 Hz during awake craniotomy before tumour resection, with one continuous run per patient. Signals were converted from the BCI2000 `signals` export to BrainVision float32 with stored values preserved exactly. Identifying BCI2000 parameters were withheld, and the remaining parameters were saved as JSON.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,27 +19,26 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
-    },
-    {
       "term": "ECoG"
     },
     {
-      "term": "intraoperative recording"
-    },
-    {
-      "term": "high-grade glioma"
-    },
-    {
-      "term": "awake craniotomy"
-    },
-    {
-      "term": "resting state"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Glioma",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
+    },
+    {
+      "term": "intraoperative monitoring"
+    },
+    {
+      "term": "awake craniotomy"
+    },
+    {
+      "term": "BCI2000"
     }
   ],
   "related_identifiers": [
@@ -83,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1ce76f8c1270a0dd180a450a7c62443c0961cf1a4fe3021c6a8c5c10f36e4c68"
+  "source_hash": "02aa27d7d718c76228f5f6661439ad8b442d6e7bf441c4f586f05b70701f41b9"
 }
