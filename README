@@ -2,6 +2,11 @@
 
 NEMAR BIDS release of figshare record 10.6084/m9.figshare.4766608 (PLoS One supporting information). The figshare record is openly released under CC BY 4.0.
 
+
+## Citation and contact
+
+S. Kathleen Bandt, Jarod L. Roland, Mrinal Pahwa, Carl D. Hacker, David T. Bundy, Jonathan D. Breshears, Mohit Sharma, Joshua S. Shimony, Eric C. Leuthardt. "Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)". https://figshare.com/articles/dataset/4766608. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and licence
 - figshare: "The impact of high grade glial neoplasms on human cortical electrophysiology", doi:10.6084/m9.figshare.4766608
   (supporting information of Bandt SK, Roland JL, Pahwa M, Hacker CD, Bundy DT, Breshears JD, Sharma M, Shimony JS,
@@ -33,3 +38,12 @@ Before inclusion, all patients provided written informed consent for study parti
 
 - Participant A is dominated by line noise: 60 and 120 Hz hold about 96% of the power (1-40 Hz band-passed SD 122 vs 41-84 in
   participants B-F). As released; filter before use.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Human Research and Protection Organization at Washington University School of Medicine (Bandt et al. 2017).
+
+## At a glance
+
+- 6 participant(s); task(s): rest (conversion is signal-identical; details in Conversion below).

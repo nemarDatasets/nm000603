@@ -1,5 +1,5 @@
 {
-  "Name": "Intraoperative electrocorticography in patients with high-grade glioma",
+  "Name": "Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -24,7 +24,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.4766608",
+      "DOI": "10.6084/m9.figshare.4766608",
       "URL": "https://figshare.com/articles/dataset/4766608"
     }
   ],
@@ -34,5 +34,5 @@
       "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
