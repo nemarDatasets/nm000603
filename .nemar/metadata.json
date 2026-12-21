@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)",
-  "description": "Intraoperative electrocorticography (ECoG) recorded from six patients with high-grade glioma during awake craniotomy. Each patient contributed one continuous baseline recording made before tumour resection, sampled at 1200 Hz on 64 channels. The data are a signal-identical BIDS conversion of the figshare supporting information for Bandt et al. (2017), which examined how high-grade glial neoplasms affect human cortical electrophysiology.",
-  "methods_description": "Baseline intraoperative ECoG was recorded with BCI2000 at 1200 Hz during awake craniotomy before tumour resection, with one continuous run per patient. Signals were converted from the BCI2000 `signals` export to BrainVision float32 with stored values preserved exactly. Identifying BCI2000 parameters were withheld, and the remaining parameters were saved as JSON.",
+  "description": "Intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, converted to BIDS from a Figshare deposit supporting Bandt et al. (2017). Each subject has one continuous resting-state recording sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
+  "methods_description": "Continuous intraoperative ECoG was acquired with BCI2000 at 1200 Hz (48 or 64 channels) during rest. The BCI2000 signal arrays were converted to BrainVision float32 files, and non-identifying BCI2000 parameters were retained as JSON in sourcedata.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,12 +19,15 @@
   },
   "keywords": [
     {
-      "term": "ECoG"
-    },
-    {
       "term": "Electrocorticography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "iEEG"
     },
     {
       "term": "Glioma",
@@ -32,13 +35,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
     },
     {
-      "term": "intraoperative monitoring"
+      "term": "intraoperative recording"
     },
     {
-      "term": "awake craniotomy"
-    },
-    {
-      "term": "BCI2000"
+      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -61,6 +61,11 @@
       "identifier": "https://nemar.org/dataset/nm000603",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.4766608.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -69,10 +74,11 @@
     "ieeg"
   ],
   "sizes": [
-    "526 MB (13 files)"
+    "526 MB (20 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".npz",
@@ -82,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "02aa27d7d718c76228f5f6661439ad8b442d6e7bf441c4f586f05b70701f41b9"
+  "source_hash": "9ae8899bd4fc09c1299e42091df1eaaaff00c6cb4d3a91b3f4f96b675647d50e"
 }
