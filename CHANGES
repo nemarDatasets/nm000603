@@ -1,4 +1,17 @@
-1.0.2 2026-12-02
+1.0.4	2026-12-21
+  - Completed Gate v3.1 portability and provenance cleanup for the public NEMAR release.
+  - Renamed the shared conversion helper to `code/common_paths.py` and updated all script and documentation references.
+  - Replaced internal conversion labels in BrainVision comments with `convert_bnd_ecog.py`.
+  - Expanded the README inventory and documented the clean BrainVision screen and manual state-vector inspection.
+
+1.0.3	2026-12-20
+  - Replaced machine-specific paths in code documentation and scripts with portable relative paths or environment placeholders.
+  - Renamed the conversion script to `code/convert_bnd_ecog.py` and aligned its bnd name, license, and generated metadata with the published dataset.
+  - Pinned Figshare article 4766608 version 1 in `SourceDatasets` and `ReferencesAndLinks`.
+  - Added the official NEMAR CC-BY-4.0 LICENSE file.
+  - Rewrote README counts, conversion notes, license statement, privacy statement, and verified directory layout.
+
+1.0.2	2026-12-02
   - Enrichment: Name 'Intraoperative electrocorticography in patients with high-grade glioma' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -6,9 +19,8 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-25
+1.0.1	2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
 
-Unreleased (Oct 2026, review of Julien Gadonneix's 29 Oct 2026 report)
+1.0.0	2026-10-29
   - README: participant A line-noise note.
-

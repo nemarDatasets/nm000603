@@ -17,22 +17,23 @@
   "HowToAcknowledge": "Cite Bandt SK, Roland JL, Pahwa M, et al. (2017) The impact of high grade glial neoplasms on human cortical electrophysiology. PLoS ONE 12(3): e0173448, doi:10.1371/journal.pone.0173448, and the figshare record doi:10.6084/m9.figshare.4766608.",
   "ReferencesAndLinks": [
     "https://doi.org/10.1371/journal.pone.0173448",
-    "https://doi.org/10.6084/m9.figshare.4766608"
+    "https://figshare.com/articles/dataset/4766608/1"
   ],
   "EthicsApprovals": [
     "Human Research and Protection Organization at Washington University School of Medicine (Bandt et al. 2017)"
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.4766608",
-      "URL": "https://figshare.com/articles/dataset/4766608"
+      "DOI": "10.6084/m9.figshare.4766608.v1",
+      "URL": "https://figshare.com/articles/dataset/4766608/1",
+      "Version": "1"
     }
   ],
   "GeneratedBy": [
     {
-      "Name": "dep1024b_conv.py",
+      "Name": "convert_bnd_ecog.py",
       "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.4"
 }

@@ -1,7 +1,7 @@
 participant_id	release_label	group
-sub-A	PatientA	high-grade glioma (glioblastoma), awake craniotomy
-sub-B	PatientB	high-grade glioma (glioblastoma), awake craniotomy
-sub-C	PatientC	high-grade glioma (glioblastoma), awake craniotomy
-sub-D	PatientD	high-grade glioma (glioblastoma), awake craniotomy
-sub-E	PatientE	high-grade glioma (glioblastoma), awake craniotomy
-sub-F	PatientF	high-grade glioma (glioblastoma), awake craniotomy
+sub-01	PatientA	high-grade glioma (glioblastoma), awake craniotomy
+sub-02	PatientB	high-grade glioma (glioblastoma), awake craniotomy
+sub-03	PatientC	high-grade glioma (glioblastoma), awake craniotomy
+sub-04	PatientD	high-grade glioma (glioblastoma), awake craniotomy
+sub-05	PatientE	high-grade glioma (glioblastoma), awake craniotomy
+sub-06	PatientF	high-grade glioma (glioblastoma), awake craniotomy

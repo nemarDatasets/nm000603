@@ -2,12 +2,12 @@
  "mode": "bnd",
  "runs": 6,
  "subjects": [
-  "sub-A",
-  "sub-B",
-  "sub-C",
-  "sub-D",
-  "sub-E",
-  "sub-F"
+  "sub-01",
+  "sub-02",
+  "sub-03",
+  "sub-04",
+  "sub-05",
+  "sub-06"
  ],
  "n_subjects": 6,
  "hours": 0.5698685185185185,
