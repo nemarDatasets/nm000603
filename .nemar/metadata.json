@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The impact of high grade glial neoplasms on human cortical electrophysiology",
-  "description": "Intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, converted to BIDS from a Figshare deposit supporting Bandt et al. (2017). Each subject has one continuous resting-state recording sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
-  "methods_description": "Continuous intraoperative ECoG was acquired with BCI2000 at 1200 Hz (48 or 64 channels) during rest. The BCI2000 signal arrays were converted to BrainVision float32 files, and non-identifying BCI2000 parameters were retained as JSON in sourcedata.",
+  "description": "Resting-state intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare deposit supporting Bandt et al. (2017). Each patient contributed one continuous recording of about 5-6 minutes, sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms alter human cortical electrophysiology.",
+  "methods_description": "Continuous intraoperative ECoG was recorded with BCI2000 at 1200 Hz from 48 or 64 channels during rest. The BCI2000 signal exports were converted to BrainVision float32 files, and non-identifying BCI2000 parameters were retained as JSON in sourcedata. The study was approved by the Washington University School of Medicine Human Research and Protection Organization, and participants gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,9 +24,6 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
-      "term": "ECoG"
-    },
-    {
       "term": "iEEG"
     },
     {
@@ -39,6 +36,9 @@
     },
     {
       "term": "resting state"
+    },
+    {
+      "term": "brain tumor"
     }
   ],
   "related_identifiers": [
@@ -55,6 +55,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000603",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0173448",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -78,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9ae8899bd4fc09c1299e42091df1eaaaff00c6cb4d3a91b3f4f96b675647d50e"
+  "source_hash": "a9ccb8c1638ed904563f67639665c9a3be72f631e5f5f637eb4cb113f04d93e0"
 }
