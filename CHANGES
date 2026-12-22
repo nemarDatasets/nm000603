@@ -1,5 +1,9 @@
+1.0.5	2026-12-22
+  - Aligned dataset Name, README H1, and converter title with the PLOS Figshare dataset title and updated SourceDatasets and ReferencesAndLinks to the resolving PLOS Figshare record URL.
+  - Regenerated derivatives/neuralreport/ on the updated dataset metadata and documented exact recording durations and PatientC_states.npz verification.
+
 1.0.4	2026-12-21
-  - Completed Gate v3.1 portability and provenance cleanup for the public NEMAR release.
+  - Completed portability and provenance cleanup for the public NEMAR release.
   - Renamed the shared conversion helper to `code/common_paths.py` and updated all script and documentation references.
   - Replaced internal conversion labels in BrainVision comments with `convert_bnd_ecog.py`.
   - Expanded the README inventory and documented the clean BrainVision screen and manual state-vector inspection.

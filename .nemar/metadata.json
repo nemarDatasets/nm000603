@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)",
+  "title": "The impact of high grade glial neoplasms on human cortical electrophysiology",
   "description": "Intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, converted to BIDS from a Figshare deposit supporting Bandt et al. (2017). Each subject has one continuous resting-state recording sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
   "methods_description": "Continuous intraoperative ECoG was acquired with BCI2000 at 1200 Hz (48 or 64 channels) during rest. The BCI2000 signal arrays were converted to BrainVision float32 files, and non-identifying BCI2000 parameters were retained as JSON in sourcedata.",
   "license": "CC-BY-4.0",
@@ -43,14 +43,9 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.6084/m9.figshare.4766608",
-      "identifier_type": "DOI",
+      "identifier": "https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1",
+      "identifier_type": "URL",
       "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1371/journal.pone.0173448",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000603",
@@ -61,11 +56,6 @@
       "identifier": "https://nemar.org/dataset/nm000603",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.6084/m9.figshare.4766608.v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",

@@ -1,16 +1,16 @@
-# Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)
+# The impact of high grade glial neoplasms on human cortical electrophysiology
 
-NEMAR BIDS release of PLOS Figshare article 4766608, version 1, supporting the Bandt et al. (2017) publication. The source record and this dataset are licensed CC-BY-4.0.
+Intraoperative ECoG in patients with high-grade glioma (Bandt et al., 2017). NEMAR BIDS release of PLOS Figshare article 4766608, version 1, supporting the Bandt et al. (2017) publication. The source record and this dataset are licensed CC-BY-4.0.
 
 ## Citation and source
 
-S. Kathleen Bandt, Jarod L. Roland, Mrinal Pahwa, Carl D. Hacker, David T. Bundy, Jonathan D. Breshears, Mohit Sharma, Joshua S. Shimony, Eric C. Leuthardt. “The impact of high grade glial neoplasms on human cortical electrophysiology.” PLOS ONE 12(3): e0173448 (2017). Cite the article at https://doi.org/10.1371/journal.pone.0173448 and the versioned Figshare record at https://figshare.com/articles/dataset/4766608/1.
+S. Kathleen Bandt, Jarod L. Roland, Mrinal Pahwa, Carl D. Hacker, David T. Bundy, Jonathan D. Breshears, Mohit Sharma, Joshua S. Shimony, Eric C. Leuthardt. “The impact of high grade glial neoplasms on human cortical electrophysiology.” PLOS ONE 12(3): e0173448 (2017). Cite the article at doi:10.1371/journal.pone.0173448 and the versioned Figshare record at https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1.
 
 ## Contents
 
 - Exactly 6 subjects: `sub-01` through `sub-06`.
 - Exactly 0 sessions: this is a single-session layout with no `ses-*` directories.
-- Exactly 6 BrainVision recordings, one `task-rest` recording per subject, totaling `0.5699 h` (`0.57 h`).
+- Exactly 6 BrainVision recordings, one `task-rest` recording per subject (`360.106667 s` for `sub-01`, `sub-02`, `sub-03`, `sub-06`; `305.55 s` for `sub-04`, `sub-05`), totaling `2051.526667 s` (`0.5699 h`).
 - Sampling rate: `1200 Hz` for every recording.
 - Channel counts: 64 channels for `sub-01`, `sub-02`, and `sub-05`; 48 channels for `sub-03`, `sub-04`, and `sub-06`.
 - The recordings are continuous intraoperative ECoG. Values are the stored float32 signal values; channel units and electrode coordinates are not stated in the source, so the BIDS fields use `n/a` where appropriate.
@@ -121,6 +121,6 @@ The source parameter files are represented by non-identifying JSON. Fields that 
 
 Participant A contains substantial line noise in the released signal; users should apply an appropriate filter before analysis.
 
-The local dataset screen found all 12 BrainVision files clean (`12 of 12`); the screen did not parse the retained Figshare state-vector source file. `sourcedata/figshare-4766608/PatientC_states.npz` was therefore inspected manually with NumPy: its state/stimulus arrays are `uint8`/`uint16`, shape `(432128,)`, and contain zero PII. The retained `PatientA` through `PatientF` prefixes are literal Figshare source filenames; BIDS participant labels remain `sub-01` through `sub-06`.
+The local dataset screen found all 12 BrainVision files clean (`12 of 12`); the screen did not parse the retained Figshare state-vector source file. `sourcedata/figshare-4766608/PatientC_states.npz` was therefore inspected manually with NumPy (`allow_pickle=False`): all 9 keys (`Running`, `Recording`, `SourceTime`, `StimulusTime`, `StimulusCode`, `StimulusType`, `StimulusBegin`, `PhaseInSequence`, `SelectedStimulus`) are purely numeric `uint8`/`uint16` arrays of shape `(432128,)` and contain zero strings, objects, or PII. The retained `PatientA` through `PatientF` prefixes are literal Figshare source filenames; BIDS participant labels remain `sub-01` through `sub-06`.
 
-The release license is verified as CC-BY-4.0 for Figshare record 4766608 version 1, with the full license text retained in `LICENSE`; no license caveat applies. The root metadata pins `SourceDatasets` version `1` at `10.6084/m9.figshare.4766608.v1`.
+The release license is verified as CC-BY-4.0 for Figshare record 4766608 version 1, with the full license text retained in `LICENSE`; no license caveat applies. The root metadata pins `SourceDatasets` version `1` to `https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1`.

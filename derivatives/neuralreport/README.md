@@ -1,11 +1,11 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)`.
+Automated signal quality and feasibility summary for `The impact of high grade glial neoplasms on human cortical electrophysiology`.
 
 - **QC Status**: PASSED
 - **Modality**: IEEG
 - **Tier**: light
-- **NeuralReport Mode**: standard validation
+- **NeuralReport Mode**: route_study+validate_study
 - **Subjects Analyzed**: 6
 - **Recordings Loaded**: 6 / 6
 - **Total Recording Duration**: 0.5699 hours

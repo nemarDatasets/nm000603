@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "BIDS participant identifier (sub-01 through sub-06)"
+  },
   "release_label": {
     "Description": "patient label in the release file captions (S<n> File: Patient<X>data / Patient<X>params)"
   },

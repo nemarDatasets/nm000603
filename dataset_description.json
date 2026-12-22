@@ -1,5 +1,5 @@
 {
-  "Name": "Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)",
+  "Name": "The impact of high grade glial neoplasms on human cortical electrophysiology",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -14,18 +14,16 @@
     "Joshua S. Shimony",
     "Eric C. Leuthardt"
   ],
-  "HowToAcknowledge": "Cite Bandt SK, Roland JL, Pahwa M, et al. (2017) The impact of high grade glial neoplasms on human cortical electrophysiology. PLoS ONE 12(3): e0173448, doi:10.1371/journal.pone.0173448, and the figshare record doi:10.6084/m9.figshare.4766608.",
+  "HowToAcknowledge": "Cite Bandt SK, Roland JL, Pahwa M, et al. (2017) The impact of high grade glial neoplasms on human cortical electrophysiology. PLOS ONE 12(3): e0173448 (doi:10.1371/journal.pone.0173448), and the PLOS Figshare dataset record https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1.",
   "ReferencesAndLinks": [
-    "https://doi.org/10.1371/journal.pone.0173448",
-    "https://figshare.com/articles/dataset/4766608/1"
+    "https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1"
   ],
   "EthicsApprovals": [
     "Human Research and Protection Organization at Washington University School of Medicine (Bandt et al. 2017)"
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.4766608.v1",
-      "URL": "https://figshare.com/articles/dataset/4766608/1",
+      "URL": "https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1",
       "Version": "1"
     }
   ],
@@ -35,5 +33,5 @@
       "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }
