@@ -31,6 +31,7 @@ dataset_description.json
 participants.tsv
 participants.json
 .bidsignore
+.gitattributes
 .nemar/metadata.json
 .gitignore
 .github/workflows/bids-validation.yml
