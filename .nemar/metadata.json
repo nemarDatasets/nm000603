@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The impact of high grade glial neoplasms on human cortical electrophysiology",
-  "description": "Resting-state intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare deposit supporting Bandt et al. (2017). Each patient contributed one continuous recording of about 5-6 minutes, sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms alter human cortical electrophysiology.",
-  "methods_description": "Continuous intraoperative ECoG was recorded with BCI2000 at 1200 Hz from 48 or 64 channels during rest. The BCI2000 signal exports were converted to BrainVision float32 files, and non-identifying BCI2000 parameters were retained as JSON in sourcedata. The study was approved by the Washington University School of Medicine Human Research and Protection Organization, and participants gave written informed consent.",
+  "description": "Continuous intraoperative electrocorticography (ECoG) recorded from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare record supporting Bandt et al. (2017). Each subject has a single resting-state recording sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms alter human cortical electrophysiology.",
+  "methods_description": "Intraoperative ECoG was acquired with BCI2000 at 1200 Hz in six patients (48 or 64 channels, 305-360 s of resting recording each). The BCI2000 signal arrays were converted to BrainVision float32 files, and non-identifying BCI2000 parameters were retained as JSON in sourcedata.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a9ccb8c1638ed904563f67639665c9a3be72f631e5f5f637eb4cb113f04d93e0"
+  "source_hash": "acf73cf7d3b20b447adfc51a59f7b889ccd7413e9cc1e4ce1fd6cd56110499b8"
 }
