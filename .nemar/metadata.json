@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The impact of high grade glial neoplasms on human cortical electrophysiology",
-  "description": "Continuous intraoperative electrocorticography (ECoG) recorded from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare record supporting Bandt et al. (2017). Each subject has a single resting-state recording sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms alter human cortical electrophysiology.",
-  "methods_description": "Intraoperative ECoG was acquired with BCI2000 at 1200 Hz in six patients (48 or 64 channels, 305-360 s of resting recording each). The BCI2000 signal arrays were converted to BrainVision float32 files, and non-identifying BCI2000 parameters were retained as JSON in sourcedata.",
+  "description": "Intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, collected to examine how glial neoplasms affect human cortical electrophysiology. The dataset contains continuous resting-state recordings sampled at 1200 Hz with 48 or 64 channels per subject. It is a BIDS conversion of the PLOS Figshare data record supporting Bandt et al. (2017).",
+  "methods_description": "Continuous intraoperative ECoG was recorded with BCI2000 at 1200 Hz during rest (about 305-360 s per patient; 48 or 64 channels). The BCI2000 signal arrays were converted to BrainVision float32 files, and non-identifying acquisition parameters were retained as JSON.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,12 +19,10 @@
   },
   "keywords": [
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "electrocorticography"
     },
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Glioma",
@@ -32,13 +30,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
     },
     {
-      "term": "intraoperative recording"
+      "term": "brain tumor"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "brain tumor"
+      "term": "cortical electrophysiology"
     }
   ],
   "related_identifiers": [
@@ -76,12 +74,11 @@
     ".html",
     ".json",
     ".md",
-    ".npz",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "acf73cf7d3b20b447adfc51a59f7b889ccd7413e9cc1e4ce1fd6cd56110499b8"
+  "source_hash": "6144e4bc4bf0f37ee80037a6f03737bedb8d4bd318dacd77159229a0bfb914c0"
 }
