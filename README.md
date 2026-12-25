@@ -1,5 +1,7 @@
 # The impact of high grade glial neoplasms on human cortical electrophysiology
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Intraoperative ECoG in patients with high-grade glioma (Bandt et al., 2017). NEMAR BIDS release of PLOS Figshare article 4766608, version 1, supporting the Bandt et al. (2017) publication. The source record and this dataset are licensed CC-BY-4.0.
 
 ## Citation and source
