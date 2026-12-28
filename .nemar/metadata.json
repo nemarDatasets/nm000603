@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The impact of high grade glial neoplasms on human cortical electrophysiology",
-  "description": "Intraoperative electrocorticography (ECoG) recorded from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare record supporting Bandt et al. (2017). The dataset contains continuous resting-state recordings sampled at 1200 Hz with 48 or 64 channels per subject. It supports investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
-  "methods_description": "Continuous intraoperative ECoG was acquired with BCI2000 during rest at 1200 Hz (48 or 64 channels; about 305-360 s per subject). The BCI2000 signal arrays were converted to BrainVision float32 files with non-identifying parameters retained as JSON. The protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine, and participants gave written informed consent.",
+  "description": "Intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare record supporting Bandt et al. (2017). Each subject has one continuous resting-state recording sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms alter human cortical electrophysiology.",
+  "methods_description": "Continuous intraoperative ECoG was recorded with BCI2000 at 1200 Hz (48 or 64 channels) during rest, for roughly 305-360 s per subject. The BCI2000 signal arrays were converted to BrainVision float32 files. The study protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine, and participants gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,6 +20,9 @@
   "keywords": [
     {
       "term": "electrocorticography"
+    },
+    {
+      "term": "ECoG"
     },
     {
       "term": "iEEG"
@@ -80,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3696f5a31d14698b9ee5fdb964441a64387d3d7680f106cba6a87ba8c463121a"
+  "source_hash": "5f1c0e6c1b5edb4502a2be7dab7dcc463de04102d71c62dfc8b1424f5983ab9a"
 }
