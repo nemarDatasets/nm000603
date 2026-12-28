@@ -14,7 +14,7 @@ S. Kathleen Bandt, Jarod L. Roland, Mrinal Pahwa, Carl D. Hacker, David T. Bundy
 - Exactly 6 BrainVision recordings, one `task-rest` recording per subject (`360.106667 s` for `sub-01`, `sub-02`, `sub-03`, `sub-06`; `305.55 s` for `sub-04`, `sub-05`), totaling `2051.526667 s` (`0.5699 h`).
 - Sampling rate: `1200 Hz` for every recording.
 - Channel counts: 64 channels for `sub-01`, `sub-02`, and `sub-05`; 48 channels for `sub-03`, `sub-04`, and `sub-06`.
-- The recordings are continuous intraoperative ECoG. Values are the stored float32 signal values; channel units and electrode coordinates are not stated in the source, so the BIDS fields use `n/a` where appropriate.
+- The recordings are continuous intraoperative ECoG. Values are the stored float32 signal values; channel units, electrode coordinates, reference scheme, anesthesia/wakefulness state, and electrode placement relative to the tumor are not specified in the upstream release, so the corresponding BIDS fields use `n/a` where appropriate.
 
 ## Conversion
 
@@ -109,7 +109,7 @@ sub-06/ieeg/sub-06_space-Other_electrodes.tsv
 
 ## Privacy and ethics
 
-The source parameter files are represented by non-identifying JSON. Fields that may identify a person, place, device, session, run, or date are recorded as withheld or empty, and date strings in retained software metadata are replaced with `[date omitted]`. No personal paths, patient names, or acquisition dates are exposed in the sourcedata JSON values. The study protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine, and participants provided written informed consent, as reported by Bandt et al. (2017).
+In earlier versions of this copy, source parameter files were represented as non-identifying JSON with potentially identifying fields withheld or redacted; those source archive files were removed on 2026-12-25 and remain available at the upstream Figshare record. No personal paths, patient names, or acquisition dates are exposed in this release. The study protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine, and participants provided written informed consent, as reported by Bandt et al. (2017).
 
 ## Quality note
 
