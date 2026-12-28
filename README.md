@@ -1,6 +1,5 @@
 # The impact of high grade glial neoplasms on human cortical electrophysiology
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
 Intraoperative ECoG in patients with high-grade glioma (Bandt et al., 2017). NEMAR BIDS release of PLOS Figshare article 4766608, version 1, supporting the Bandt et al. (2017) publication. The source record and this dataset are licensed CC-BY-4.0.
 
@@ -116,6 +115,5 @@ The source parameter files are represented by non-identifying JSON. Fields that 
 
 Participant A contains substantial line noise in the released signal; users should apply an appropriate filter before analysis.
 
-The local dataset screen found all 12 BrainVision files clean (`12 of 12`); the screen did not parse the retained Figshare state-vector source file. `sourcedata/figshare-4766608/PatientC_states.npz` was therefore inspected manually with NumPy (`allow_pickle=False`): all 9 keys (`Running`, `Recording`, `SourceTime`, `StimulusTime`, `StimulusCode`, `StimulusType`, `StimulusBegin`, `PhaseInSequence`, `SelectedStimulus`) are purely numeric `uint8`/`uint16` arrays of shape `(432128,)` and contain zero strings, objects, or PII. The retained `PatientA` through `PatientF` prefixes are literal Figshare source filenames; BIDS participant labels remain `sub-01` through `sub-06`.
 
 The release license is verified as CC-BY-4.0 for Figshare record 4766608 version 1, with the full license text retained in `LICENSE`; no license caveat applies. The root metadata pins `SourceDatasets` version `1` to `https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1`.
