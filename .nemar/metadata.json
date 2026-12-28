@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The impact of high grade glial neoplasms on human cortical electrophysiology",
-  "description": "This dataset contains continuous intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare record supporting Bandt et al. (2017). Resting-state recordings were sampled at 1200 Hz with 48 or 64 channels per subject. The data support investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
-  "methods_description": "Intraoperative ECoG was recorded with BCI2000 during a resting task at 1200 Hz (48 or 64 channels). The BCI2000 signal arrays were converted to BrainVision float32 files, with non-identifying BCI2000 parameters retained as JSON. Participants gave written informed consent under approval from the Washington University School of Medicine human research protection organization.",
+  "description": "Intraoperative electrocorticography (ECoG) recorded from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare record supporting Bandt et al. (2017). The dataset contains continuous resting-state recordings sampled at 1200 Hz with 48 or 64 channels per subject. It supports investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
+  "methods_description": "Continuous intraoperative ECoG was acquired with BCI2000 during rest at 1200 Hz (48 or 64 channels; about 305-360 s per subject). The BCI2000 signal arrays were converted to BrainVision float32 files with non-identifying parameters retained as JSON. The protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine, and participants gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,9 +19,7 @@
   },
   "keywords": [
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "electrocorticography"
     },
     {
       "term": "iEEG"
@@ -32,13 +30,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
     },
     {
-      "term": "intraoperative recording"
+      "term": "brain tumor"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "brain tumor"
+      "term": "intraoperative recording"
     }
   ],
   "related_identifiers": [
@@ -82,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0034f2205b8ded1fac8e9a6618737e3c98cdfa5ba9fbeb5d92b55bc80ac19984"
+  "source_hash": "3696f5a31d14698b9ee5fdb964441a64387d3d7680f106cba6a87ba8c463121a"
 }
