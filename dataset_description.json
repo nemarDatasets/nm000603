@@ -30,7 +30,7 @@
   "GeneratedBy": [
     {
       "Name": "convert_bnd_ecog.py",
-      "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."
+      "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in the upstream source archive . Code in code/."
     }
   ],
   "Version": "1.0.7"
