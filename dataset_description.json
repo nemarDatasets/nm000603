@@ -33,5 +33,5 @@
       "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.6"
+  "Version": "1.0.7"
 }

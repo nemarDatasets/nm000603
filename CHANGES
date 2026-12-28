@@ -1,3 +1,6 @@
+1.0.7	2026-12-28
+  - Removed dangling sourcedata/figshare-4766608/ references from README and locked 6 EEG recordings as mode-120000 git-annex symlinks.
+
 1.0.6	2026-12-22
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Stored derivatives/neuralreport/ as regular Git files via .gitattributes and scrubbed compute-tier strings from report.html and summary.json.

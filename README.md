@@ -19,7 +19,7 @@ S. Kathleen Bandt, Jarod L. Roland, Mrinal Pahwa, Carl D. Hacker, David T. Bundy
 
 ## Conversion
 
-The source BCI2000 `signals` arrays were written as BrainVision float32 files. `code/conversion_report.json` records the source-file hashes, dimensions, sampling rates, and read-back checks; all six recordings pass the byte/read-back and MNE checks. Non-identifying BCI2000 parameters are retained as JSON under `sourcedata/figshare-4766608/`; identifying fields and date strings are withheld or redacted.
+The source BCI2000 `signals` arrays were written as BrainVision float32 files. `code/conversion_report.json` records the source-file hashes, dimensions, sampling rates, and read-back checks; all six recordings pass the byte/read-back and MNE checks. Original source archives (including non-identifying BCI2000 parameter JSONs) were removed on 2026-12-25 and remain available at the upstream Figshare record.
 
 ## Directory layout
 
@@ -52,14 +52,6 @@ derivatives/neuralreport/README.md
 derivatives/neuralreport/dataset_description.json
 derivatives/neuralreport/report.html
 derivatives/neuralreport/summary.json
-sourcedata/figshare-4766608/
-sourcedata/figshare-4766608/PatientA_params_nonidentifying.json
-sourcedata/figshare-4766608/PatientB_params_nonidentifying.json
-sourcedata/figshare-4766608/PatientC_params_nonidentifying.json
-sourcedata/figshare-4766608/PatientC_states.npz
-sourcedata/figshare-4766608/PatientD_params_nonidentifying.json
-sourcedata/figshare-4766608/PatientE_params_nonidentifying.json
-sourcedata/figshare-4766608/PatientF_params_nonidentifying.json
 sub-01/ieeg/
 sub-02/ieeg/
 sub-03/ieeg/
