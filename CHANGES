@@ -1,4 +1,5 @@
 1.0.8	2026-12-28
+  - iEEGReference in the six *_ieeg.json files no longer points to a file that is not in this copy; README names subjects by their labels (2026-12-29).
   - README, dataset_description.json and code/: wording on privacy and parameter files; code/convert_bnd_ecog.py reads only the technical parameters it uses.
   - README: noted that acquisition details (reference, anesthesia/wakefulness, electrode placement relative to tumor) are not specified in the upstream release.
 
@@ -38,4 +39,4 @@
   - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
 
 1.0.0	2026-10-29
-  - README: participant A line-noise note.
+  - README: line-noise note for sub-01.

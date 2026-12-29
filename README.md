@@ -113,7 +113,7 @@ This copy contains no patient names, acquisition dates or personal paths. The st
 
 ## Quality note
 
-Participant A contains substantial line noise in the released signal; users should apply an appropriate filter before analysis.
+Line noise at 60 Hz is present in all six recordings, strongest in `sub-01` and weakest in `sub-06`; apply an appropriate filter before analysis.
 
 
 The release license is verified as CC-BY-4.0 for Figshare record 4766608 version 1, with the full license text retained in `LICENSE`; no license caveat applies. The root metadata pins `SourceDatasets` version `1` to `https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1`.

@@ -20,7 +20,7 @@
       "AcquisitionMode": "0"
     }
   },
-  "iEEGReference": "n/a (not stated in the release; BCI2000 CommonReference parameter in sourcedata JSON)",
+  "iEEGReference": "n/a (not stated in the release; the BCI2000 parameter CommonReference is listed under HardwareFilters)",
   "iEEGGround": "n/a",
   "iEEGPlacementScheme": "intraoperative subdural grid over the tumour and surrounding cortex (Bandt et al. 2017)",
   "ECOGChannelCount": 48,
