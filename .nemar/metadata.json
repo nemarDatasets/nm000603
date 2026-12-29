@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The impact of high grade glial neoplasms on human cortical electrophysiology",
-  "description": "Intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare record supporting Bandt et al. (2017). Each subject has one continuous resting-state recording sampled at 1200 Hz with 48 or 64 channels. The data support investigation of how high-grade glial neoplasms alter human cortical electrophysiology.",
-  "methods_description": "Continuous intraoperative ECoG was recorded with BCI2000 at 1200 Hz (48 or 64 channels) during rest, for roughly 305-360 s per subject. The BCI2000 signal arrays were converted to BrainVision float32 files. The study protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine, and participants gave written informed consent.",
+  "description": "This dataset contains continuous intraoperative electrocorticography (ECoG) resting-state recordings from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare deposit accompanying Bandt et al. (2017). Recordings were sampled at 1200 Hz with 48 or 64 channels per subject. The data support investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
+  "methods_description": "Intraoperative ECoG was recorded with BCI2000 at 1200 Hz from 48 or 64 channels during a resting task (about 305-360 s per subject). The BCI2000 signal arrays were converted to BrainVision float32 files and verified by read-back checks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,13 +19,15 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "ECoG"
     },
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Glioma",
@@ -37,9 +39,6 @@
     },
     {
       "term": "resting state"
-    },
-    {
-      "term": "intraoperative recording"
     }
   ],
   "related_identifiers": [
@@ -70,7 +69,7 @@
     "ieeg"
   ],
   "sizes": [
-    "526 MB (20 files)"
+    "526 MB (13 files)"
   ],
   "formats": [
     ".eeg",
@@ -83,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5f1c0e6c1b5edb4502a2be7dab7dcc463de04102d71c62dfc8b1424f5983ab9a"
+  "source_hash": "f76255fb427cc13395fb063a4c9aa1b0f6603c9982785cd35782e8a8acd516d0"
 }
