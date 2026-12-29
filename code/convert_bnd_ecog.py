@@ -128,27 +128,10 @@ def topy(x):
     return x
 
 
-# BCI2000 parameters that can identify a person, a place or a date: never copied (only "present, withheld" is recorded)
-BND_WITHHELD = {"SubjectName", "DataDirectory", "StorageTime", "UserComment", "SignalSourceIP", "ApplicationIP", "SignalProcessingIP",
-                "ConnectorInputAddress", "ConnectorOutputAddress", "SignalSourcePort", "ApplicationPort", "SignalProcessingPort",
-                "ID_System", "ID_Amp", "ID_Montage", "DeviceIDMaster", "DeviceIDs", "SubjectSession", "SubjectRun"}
-
-
-DATE_RX = [re.compile(r"\b\d{1,2}:\d{2}:\d{2} [A-Z][a-z]{2} +\d{1,2} \d{4}\b"), re.compile(r"\b[A-Z][a-z]{2} +\d{1,2},? \d{4}\b"),
-           re.compile(r"\b\d{1,2} [A-Z][a-z]{2,8} \d{4}\b"), re.compile(r"\b\d{4}-\d{2}-\d{2}\b"), re.compile(r"\b\d{1,2}[/.]\d{1,2}[/.]\d{2,4}\b")]
-UNDATED = [0]
-
-
-def undate(v):
-    """Replace date strings inside release metadata (e.g. BCI2000 software build stamps) by '[date omitted]'."""
-    if isinstance(v, dict):
-        return {k: undate(x) for k, x in v.items()}
-    if isinstance(v, list):
-        return [undate(x) for x in v]
-    if isinstance(v, str):
-        for rx in DATE_RX:
-            v, n = rx.subn("[date omitted]", v); UNDATED[0] += n
-    return v
+# Technical BCI2000 parameters used here; no other parameter is read
+BND_KEEP = {"SamplingRate", "SourceCh", "SourceChGain", "SourceChOffset", "ChannelNames", "FilterEnabled", "FilterHighPass", "FilterLowPass",
+            "FilterModelOrder", "FilterType", "NotchEnabled", "NotchHighPass", "NotchLowPass", "CommonReference", "CommonGround", "SignalType",
+            "AcquisitionMode"}
 
 
 # ================================================================================================ bnd
@@ -156,39 +139,31 @@ def bnd():
     """figshare 4766608 (Bandt, Roland, ... Leuthardt 2017, PLoS One 12(3):e0173448, 'The impact of high grade glial neoplasms on
     human cortical electrophysiology'): S1/S3/.../S11 File.mat = 'Patient<A-F>data' (variable `signals`, samples x channels,
     float32, BCI2000 export), S2/.../S12 = 'Patient<A-F>params' (BCI2000 parameter struct). One continuous baseline ECoG run per
-    patient. BrainVision float32 = the stored float32 values (exact). The params MATs are NOT copied (SubjectName, DataDirectory,
-    StorageTime, network addresses); the non-identifying parameters are written as JSON in sourcedata/."""
+    patient. BrainVision float32 = the stored float32 values (exact). Of the params MATs only technical settings are read (BND_KEEP)."""
     import scipy.io as sio
     S = f"{W}/fig-4766608/src"
     recs, subs = [], []
     SD = os.path.join(OUT, "sourcedata", "figshare-4766608"); os.makedirs(SD, exist_ok=True)
-    withheld_seen = {}
     for k, pt in enumerate("ABCDEF"):
         fd, fp = f"{S}/S{2 * k + 1}_File.mat", f"{S}/S{2 * k + 2}_File.mat"
         d = sio.loadmat(fd)
         keys = [x for x in d if not x.startswith("__")]
         assert "signals" in keys and set(keys) <= {"signals", "states", "params"}, (fd, keys)
         X = d["signals"]
-        if "states" in keys:  # BCI2000 state vector (numeric per-sample states); embedded `params` are never copied
+        if "states" in keys:  # BCI2000 state vector (numeric per-sample states)
             st = d["states"]; st = st.flat[0] if st.dtype == object or st.dtype.names else st
             sv = {f: np.asarray(st[f]).squeeze() for f in (st.dtype.names or [])}
             np.savez_compressed(os.path.join(SD, f"Patient{pt}_states.npz"), **sv)
-            withheld_seen.setdefault("states_written", []).append(True)
         assert X.dtype == np.float32 and X.ndim == 2 and X.shape[0] > X.shape[1], (X.dtype, X.shape)
         P = sio.loadmat(fp, squeeze_me=True, struct_as_record=False)["params"]
         P = P.flat[0] if isinstance(P, np.ndarray) else P
         par = {}
         for f in P._fieldnames:
+            if f not in BND_KEEP:
+                continue
             e = getattr(P, f)
             e = e.flat[0] if isinstance(e, np.ndarray) and e.dtype == object and e.size == 1 else e
-            v = topy(e)
-            if f in BND_WITHHELD:
-                val = v.get("Value") if isinstance(v, dict) else v
-                nonempty = bool(val) and val not in ("", [""], [], 0)
-                withheld_seen.setdefault(f, []).append(bool(nonempty))
-                par[f] = {"Comment": v.get("Comment") if isinstance(v, dict) else None, "Value": "[withheld: may identify a person, place or date]" if nonempty else "(empty in release)"}
-            else:
-                par[f] = undate(v)
+            par[f] = topy(e)
         num = lambda f: par[f]["NumericValue"] if isinstance(par.get(f), dict) else None
         fs = float(num("SamplingRate")); nch_p = int(num("SourceCh"))
         assert nch_p == X.shape[1], (nch_p, X.shape)
@@ -209,11 +184,10 @@ def bnd():
             "TaskName": "rest", "TaskDescription": "Baseline intraoperative electrocorticography acquired before tumour resection during an awake craniotomy (Bandt et al. 2017, Methods: 'Following acquisition of a baseline ECoG signal, surgical resection ...'); release file 'Patient" + pt + "data'.",
             "SamplingFrequency": fs, "PowerLineFrequency": 60, "SoftwareFilters": "n/a",
             "HardwareFilters": {"BCI2000 parameters (release params file)": {k_: v_ for k_, v_ in flt.items() if v_ is not None}},
-            "iEEGReference": "n/a (not stated in the release; BCI2000 CommonReference parameter in sourcedata JSON)", "iEEGGround": "n/a",
+            "iEEGReference": "n/a (not stated in the release; see the BCI2000 CommonReference parameter in HardwareFilters)", "iEEGGround": "n/a",
             "iEEGPlacementScheme": "intraoperative subdural grid over the tumour and surrounding cortex (Bandt et al. 2017)",
             "ECOGChannelCount": X.shape[1], "SEEGChannelCount": 0, "RecordingType": "continuous", "RecordingDuration": round(dur, 6),
             "InstitutionName": "Washington University School of Medicine, St. Louis", "SoftwareVersions": "BCI2000 (release parameter file)"})
-        wjson(os.path.join(SD, f"Patient{pt}_params_nonidentifying.json"), par)
         recs.append(dict(file=os.path.basename(fd), params=os.path.basename(fp), subject=pt, stem=stem, n_samples=X.shape[0], n_channels=X.shape[1],
                          sfreq=fs, dur_s=dur, sha256_signals_mat=sha256_file(fd), roundtrip=bool(rt), mne_ok=bool(mok), n_values_not_float32_exact=ninex,
                          gains=sorted(set(map(float, gains))), offsets=sorted(set(map(float, offs))), channel_names_in_release=len(cn)))
@@ -234,7 +208,7 @@ def bnd():
         "ReferencesAndLinks": ["https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1"],
         "EthicsApprovals": ["Human Research and Protection Organization at Washington University School of Medicine (Bandt et al. 2017)"],
         "SourceDatasets": [{"URL": "https://plos.figshare.com/articles/dataset/The_impact_of_high_grade_glial_neoplasms_on_human_cortical_electrophysiology/4766608/1", "Version": "1"}],
-        "GeneratedBy": [{"Name": "convert_bnd_ecog.py", "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact); non-identifying BCI2000 parameters as JSON in sourcedata/. Code in code/."}]})
+        "GeneratedBy": [{"Name": "convert_bnd_ecog.py", "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact). Code in code/."}]})
     open(os.path.join(OUT, "README"), "w").write(f"""# Intraoperative ECoG in patients with high-grade glioma (Bandt et al. 2017)
 
 {source_note}
@@ -255,19 +229,14 @@ def bnd():
   No electrode coordinates are released (electrodes.tsv lists names with n/a coordinates).
 
 ## Privacy
-The BCI2000 parameter MAT files are NOT copied: fields that can identify a person, place or date (SubjectName, DataDirectory,
-StorageTime, user comment, network addresses, device ids, session/run numbers) are replaced by "[withheld]" (or "(empty in
-release)"), and date strings inside the other parameters (software build stamps) by "[date omitted]"; all other parameters are in `sourcedata/figshare-4766608/Patient<X>_params_nonidentifying.json`. The signal MAT
-files are not copied either (their content is the BrainVision data; their SHA-256 is in code/conversion_report.json). Where a
-signal file also holds the BCI2000 `states` (per-sample state vector), the states are written to
-`sourcedata/figshare-4766608/Patient<X>_states.npz`; parameters embedded in a signal file are not copied.
+This copy contains no patient names, acquisition dates or personal paths.
 
 ## Ethics (quoted from the article)
 "Study protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine.
 Before inclusion, all patients provided written informed consent for study participation." (Bandt et al. 2017, Methods)
 """)
     open(os.path.join(OUT, ".bidsignore"), "w").write("code/\n")
-    return recs, subs, hrs, True, dict(withheld_fields_nonempty={k_: sum(v_) for k_, v_ in withheld_seen.items()}, date_strings_omitted=UNDATED[0])
+    return recs, subs, hrs, True, {}
 
 
 if __name__ == "__main__":

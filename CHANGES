@@ -1,5 +1,6 @@
 1.0.8	2026-12-28
-  - README: updated Privacy and ethics section to past tense after removal of sourcedata JSONs, and noted that acquisition details (reference, anesthesia/wakefulness, electrode placement relative to tumor) are not specified in the upstream release.
+  - README, dataset_description.json and code/: wording on privacy and parameter files; code/convert_bnd_ecog.py reads only the technical parameters it uses.
+  - README: noted that acquisition details (reference, anesthesia/wakefulness, electrode placement relative to tumor) are not specified in the upstream release.
 
 1.0.7	2026-12-28
   - Removed dangling sourcedata/figshare-4766608/ references from README and locked 6 EEG recordings as mode-120000 git-annex symlinks.

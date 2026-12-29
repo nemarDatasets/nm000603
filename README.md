@@ -18,7 +18,7 @@ S. Kathleen Bandt, Jarod L. Roland, Mrinal Pahwa, Carl D. Hacker, David T. Bundy
 
 ## Conversion
 
-The source BCI2000 `signals` arrays were written as BrainVision float32 files. `code/conversion_report.json` records the source-file hashes, dimensions, sampling rates, and read-back checks; all six recordings pass the byte/read-back and MNE checks. Original source archives (including non-identifying BCI2000 parameter JSONs) were removed on 2026-12-25 and remain available at the upstream Figshare record.
+The source BCI2000 `signals` arrays were written as BrainVision float32 files. `code/conversion_report.json` records the source-file hashes, dimensions, sampling rates, and read-back checks; all six recordings pass the byte/read-back and MNE checks. The original source files are not part of this copy.
 
 ## Directory layout
 
@@ -109,7 +109,7 @@ sub-06/ieeg/sub-06_space-Other_electrodes.tsv
 
 ## Privacy and ethics
 
-In earlier versions of this copy, source parameter files were represented as non-identifying JSON with potentially identifying fields withheld or redacted; those source archive files were removed on 2026-12-25 and remain available at the upstream Figshare record. No personal paths, patient names, or acquisition dates are exposed in this release. The study protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine, and participants provided written informed consent, as reported by Bandt et al. (2017).
+This copy contains no patient names, acquisition dates or personal paths. The study protocol was approved by the Human Research and Protection Organization at Washington University School of Medicine, and participants provided written informed consent, as reported by Bandt et al. (2017).
 
 ## Quality note
 
