@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The impact of high grade glial neoplasms on human cortical electrophysiology",
-  "description": "This dataset contains continuous intraoperative electrocorticography (ECoG) resting-state recordings from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare deposit accompanying Bandt et al. (2017). Recordings were sampled at 1200 Hz with 48 or 64 channels per subject. The data support investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
-  "methods_description": "Intraoperative ECoG was recorded with BCI2000 at 1200 Hz from 48 or 64 channels during a resting task (about 305-360 s per subject). The BCI2000 signal arrays were converted to BrainVision float32 files and verified by read-back checks.",
+  "description": "Continuous intraoperative electrocorticography (ECoG) recordings from six patients with high-grade glioma, released in BIDS format from the PLOS Figshare deposit accompanying Bandt et al. (2017). Resting-state recordings were sampled at 1200 Hz with 48 or 64 channels per subject. The data support investigation of how high-grade glial neoplasms affect human cortical electrophysiology.",
+  "methods_description": "Intraoperative ECoG was recorded at 1200 Hz during a resting task (about 305-360 s per subject) with 48 or 64 channels. Source BCI2000 signal arrays were converted to BrainVision float32 files. Participants gave written informed consent under approval from the Washington University School of Medicine Human Research and Protection Organization.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "ECoG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "Glioma",
@@ -36,6 +36,9 @@
     },
     {
       "term": "brain tumor"
+    },
+    {
+      "term": "intraoperative recording"
     },
     {
       "term": "resting state"
@@ -82,5 +85,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f76255fb427cc13395fb063a4c9aa1b0f6603c9982785cd35782e8a8acd516d0"
+  "source_hash": "e479fc6ca1ce7198dd016a6cecb9c84bd5ff1bbd72a5660836d396cd7e8f30a5"
 }
