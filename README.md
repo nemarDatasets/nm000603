@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000603-blue)](https://doi.org/10.82901/nemar.nm000603)
+
 # The impact of high grade glial neoplasms on human cortical electrophysiology
 
 
