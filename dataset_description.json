@@ -33,5 +33,6 @@
       "Description": "BCI2000 `signals` exports written as BrainVision float32 (stored values exact). Code in code/."
     }
   ],
-  "Version": "1.0.8"
+  "Version": "1.0.8",
+  "DatasetDOI": "10.82901/nemar.nm000603"
 }
